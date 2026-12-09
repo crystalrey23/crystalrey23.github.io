@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.crystalrey23.twa",
+      "sha256_cert_fingerprints": [
+        "D3:07:43:6A:B5:55:78:89:66:60:8A:41:4F:06:C6:9C:61:EA:B2:71:C0:CA:E6:F6:6C:88:FB:C3:70:0C:B9:C1"
+      ]
+    }
+  }
+]
